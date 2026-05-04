@@ -1,0 +1,9 @@
+build/
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.lib
+*.pdb
+*.exp

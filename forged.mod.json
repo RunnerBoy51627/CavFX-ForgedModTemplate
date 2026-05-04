@@ -1,0 +1,17 @@
+{
+  "modloader": "CavFX-Forged",
+  "game": "CavFX",
+  "id": "example_forged_mod",
+  "name": "Example Forged Mod",
+  "version": "1.0.0",
+  "author": "YourNameHere",
+  "description": "A starter CavFX Forged mod.",
+  "entry": "ExampleForgedMod.dll",
+  "dependencies": [
+    {
+      "id": "cavfx_forged_core",
+      "version": "0.1.0",
+      "required": true
+    }
+  ]
+}
